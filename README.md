@@ -148,13 +148,12 @@ Open **Files** and select a Markdown file to switch between **Rendered** and
 **Raw**. The same controls work for local and remote spaces. Files and folders
 show Material icons; git-ignored entries are dimmed.
 
-Click an HTML file in a remote space to open it in your browser. The mod
-starts a small server for the Files folder on that machine (it needs
-`python3` there) and an SSH tunnel to it. Both close after 5 minutes without
-use and start again on the next click. The Herdr machine name must be
-something `ssh` can reach, such as a Host from `~/.ssh/config`. Select
-**View source** to load the HTML in Herdr. Local HTML opens
-as source. A PDF shows an **Open in browser** button in a remote space, through
+Click an HTML file to open it in your browser. Local files open directly.
+In a remote space the mod starts a small server for the Files folder on that
+machine (it needs `python3` there) and an SSH tunnel to it. Both close after
+5 minutes without use and start again on the next click. The Herdr machine
+name must be something `ssh` can reach, such as a Host from `~/.ssh/config`.
+Select **View source** to load the HTML in Herdr. A PDF shows an **Open in browser** button in a remote space, through
 the same tunnel, and **Open** locally for your default PDF app. The layout and the Files,
 Changes and Spaces mods build on Herdr's defaults. [Upstream files](https://github.com/herdrdev/herdr-app/tree/master/defaults) · [Apache-2.0 license](config/herdr-app/LICENSE-files-preview)
 

@@ -331,7 +331,7 @@ export default class Files extends View {
     if (ext === "pdf") { this.pdf = true; return; }
     cx.spawn(async cx => {
       try {
-        if (openHtml && on && (ext === "html" || ext === "htm")) {
+        if (openHtml && (ext === "html" || ext === "htm")) {
           try {
             await this.openExternal(root, path, on, current);
             if (current()) this.browserOpened = true;
